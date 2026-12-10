@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Rail Recipes · Quiet Optics</title>
+<meta name="description" content="Wooden railway layouts from the track you own, built piece by piece.">
+<link rel="canonical" href="https://quietoptics.com/railrecipes/index.html">
+<meta property="og:site_name" content="Quiet Optics">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rail Recipes · Quiet Optics">
+<meta property="og:description" content="Wooden railway layouts from the track you own, built piece by piece.">
+<meta property="og:url" content="https://quietoptics.com/railrecipes/index.html">
+<meta property="og:image" content="https://quietoptics.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e16">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f6f9">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    /* Spectral instrument — dark (default) */
+    --bg:#0a0e16; --bg-tint:#0c1220; --panel:#111725; --panel2:#161d2e;
+    --ink:#e9ecf2; --dim:#9aa3b4; --faint:#5c657a; --line:#1e2636; --line2:#2a3346;
+    --accent:#e09c4d; --teal:#e09c4d; --link:#e09c4d;
+    --spectrum:linear-gradient(90deg,#5fd3c4 0%,#8ebdef 32%,#8d8bd4 60%,#e09c4d 100%);
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; color:var(--ink);
+    background:
+      radial-gradient(1200px 600px at 78% -8%, rgba(95,211,196,.06), transparent 60%),
+      radial-gradient(900px 620px at 12% 4%, rgba(141,139,212,.05), transparent 62%),
+      linear-gradient(180deg, var(--bg-tint), var(--bg) 40%);
+    background-attachment:fixed; background-color:var(--bg);
+    font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased; }
+  .topline { position:fixed; top:0; left:0; right:0; height:2px; z-index:5;
+    background:var(--spectrum); opacity:.85; }
+  .wrap { position:relative; max-width:720px; margin:0 auto; padding:72px 24px 110px; }
+  .eyebrow { font:13px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
+    letter-spacing:4px; text-transform:uppercase; color:var(--teal);
+    display:inline-flex; align-items:center; gap:12px; }
+  .eyebrow::after { content:""; width:30px; height:1px; background:linear-gradient(90deg,var(--teal),transparent); }
+  h1 { font-size:2.4rem; font-weight:800; letter-spacing:-.02em; margin:.4em 0 .15em; line-height:1.1; }
+  .date { color:var(--faint); font:13px/1.5 ui-monospace,Menlo,monospace; margin-bottom:2.4em; }
+  h2 { font-size:1.16rem; font-weight:700; margin:2em 0 .5em; color:var(--ink); letter-spacing:-.01em; }
+  h3 { font-size:1.04rem; font-weight:700; margin:1.6em 0 .35em; color:var(--ink); letter-spacing:-.01em; }
+  p, li { color:var(--dim); }
+  strong { color:var(--ink); font-weight:600; }
+  em { color:var(--dim); font-style:italic; }
+  a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
+  ul { padding-left:1.2em; } li { margin:.3em 0; }
+  hr { border:0; border-top:1px solid var(--line); margin:2.6em 0; }
+  .nav { margin-top:2.6em; padding-top:26px; border-top:1px solid var(--line);
+    font:13px/1.9 ui-monospace,Menlo,monospace; color:var(--faint); }
+  .nav a { color:var(--dim); margin-right:1.5em; text-decoration:none; }
+  .nav a:hover { color:var(--accent); }
+  footer { margin-top:32px; position:relative; padding-top:22px;
+    font:13px/1.8 ui-monospace,Menlo,monospace; color:var(--faint); }
+  footer::before { content:""; position:absolute; top:0; left:0; width:110px; height:2px;
+    border-radius:2px; background:var(--spectrum); opacity:.7; }
+  footer a { color:var(--dim); text-decoration:none; } footer a:hover { color:var(--accent); }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg:#f4f6f9; --bg-tint:#eef1f6; --panel:#ffffff; --panel2:#f6f8fb;
+      --ink:#12151c; --dim:#535b6b; --faint:#7a8294; --line:#e2e6ee; --line2:#d2d8e4;
+      --accent:#9c5c14; --teal:#9c5c14; --link:#9c5c14;
+      --spectrum:linear-gradient(90deg,#1f9d8d 0%,#38669e 32%,#6d6bc0 60%,#c07a1f 100%);
+    }
+    body { background:
+      radial-gradient(1100px 560px at 80% -6%, rgba(18,134,119,.05), transparent 60%),
+      radial-gradient(820px 560px at 12% 3%, rgba(109,107,192,.05), transparent 62%),
+      linear-gradient(180deg, var(--bg-tint), var(--bg) 42%); }
+  }
+  @media (max-width:520px) { h1 { font-size:2rem; } .wrap { padding:56px 20px 80px; } }
+  .card { background:var(--panel); border:1px solid var(--line);
+    border-radius:12px; padding:18px 20px; margin:1.2em 0; }
+</style>
+</head>
+<body>
+<div class="topline" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="eyebrow">Rail Recipes</div>
+  <h1>Layouts from the track you own</h1>
+  <p>Count your wooden track, or add the boxed sets you own. Rail Recipes finds layouts that
+  really close (ovals, figure eights, bridges, sidings, passing loops) and walks you and your
+  kids through building one, piece by piece.</p>
+  <ul>
+    <li>Works out the real geometry, so the last piece meets the first</li>
+    <li>Step-by-step building with a plan that lights up each piece</li>
+    <li>Two dozen boxed sets built in</li>
+    <li>No accounts, no ads, nothing collected</li>
+  </ul>
+
+  <div class="nav">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support</a>
+  </div>
+  <footer>© 2026 Quiet Optics LLC · <a href="mailto:support@quietoptics.com">support@quietoptics.com</a></footer>
+</div>
+</body>
+</html>
