@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
-<title>Rail Recipes: layouts from the track you own</title>
-<meta name="description" content="Count the wooden train track you own, and Rail Recipes finds layouts that really close, then walks you and your kids through building one, piece by piece.">
-<link rel="canonical" href="https://quietoptics.com/railrecipes/">
+<title>Rail Recipes · Quiet Optics</title>
+<meta name="description" content="Wooden railway layouts from the track you own, built piece by piece.">
+<link rel="canonical" href="https://quietoptics.com/railrecipes/index.html">
 <meta property="og:site_name" content="Quiet Optics">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Rail Recipes: layouts from the track you own">
-<meta property="og:description" content="Count the wooden train track you own, and Rail Recipes finds layouts that really close, then walks you and your kids through building one, piece by piece.">
-<meta property="og:url" content="https://quietoptics.com/railrecipes/">
+<meta property="og:title" content="Rail Recipes · Quiet Optics">
+<meta property="og:description" content="Wooden railway layouts from the track you own, built piece by piece.">
+<meta property="og:url" content="https://quietoptics.com/railrecipes/index.html">
 <meta property="og:image" content="https://quietoptics.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,14 +24,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
   :root {
-    /* Spectral instrument — dark (default); Rail Recipes leads with signal green */
-    --bg:#0a0e16; --bg-tint:#0c1220;
-    --panel:#111725; --panel2:#161d2e;
-    --ink:#e9ecf2; --dim:#9aa3b4; --faint:#5c657a;
-    --line:#1e2636; --line2:#2a3346;
-    --app:#6fbf8f;             /* Rail Recipes green */
-    --accent:#6fbf8f;
-    --accent-glow:rgba(111,191,143,.30);
+    /* Spectral instrument — dark (default) */
+    --bg:#0a0e16; --bg-tint:#0c1220; --panel:#111725; --panel2:#161d2e;
+    --ink:#e9ecf2; --dim:#9aa3b4; --faint:#5c657a; --line:#1e2636; --line2:#2a3346;
+    --accent:#e09c4d; --teal:#e09c4d; --link:#e09c4d;
     --spectrum:linear-gradient(90deg,#5fd3c4 0%,#8ebdef 32%,#8d8bd4 60%,#e09c4d 100%);
   }
   * { box-sizing:border-box; }
@@ -42,95 +38,39 @@
       radial-gradient(900px 620px at 12% 4%, rgba(141,139,212,.05), transparent 62%),
       linear-gradient(180deg, var(--bg-tint), var(--bg) 40%);
     background-attachment:fixed; background-color:var(--bg);
-    font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     -webkit-font-smoothing:antialiased; }
-
   .topline { position:fixed; top:0; left:0; right:0; height:2px; z-index:5;
     background:var(--spectrum); opacity:.85; }
-
-  .wrap { position:relative; max-width:760px; margin:0 auto; padding:96px 24px 120px; }
-
-  .back { display:inline-block; font:12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
-    letter-spacing:2px; text-transform:uppercase; color:var(--faint);
-    text-decoration:none; margin-bottom:44px; transition:color .15s; }
-  .back:hover { color:var(--app); }
-
-  .mark { width:60px; height:60px; margin-bottom:32px; display:block;
-    filter:drop-shadow(0 0 14px var(--accent-glow)); }
+  .wrap { position:relative; max-width:720px; margin:0 auto; padding:72px 24px 110px; }
   .eyebrow { font:13px/1 ui-monospace,SFMono-Regular,Menlo,monospace;
-    letter-spacing:5px; text-transform:uppercase; color:var(--app);
+    letter-spacing:4px; text-transform:uppercase; color:var(--teal);
     display:inline-flex; align-items:center; gap:12px; }
-  .eyebrow::after { content:""; width:34px; height:1px; background:linear-gradient(90deg,var(--app),transparent); }
-  h1 { font-size:2.7rem; font-weight:800; letter-spacing:-.02em; margin:.5em 0 0; line-height:1.08; }
-  .prism { height:3px; width:132px; margin:22px 0 26px; border-radius:2px;
-    background:var(--spectrum); box-shadow:0 0 20px rgba(141,139,212,.28); }
-  .what { font-size:1.05rem; color:var(--dim); max-width:44ch; margin:0 0 40px; }
-  .hero { font-size:1.5rem; font-weight:700; letter-spacing:-.01em; line-height:1.2;
-    margin:0 0 .5em; max-width:20ch; }
-  .lede { font-size:1.18rem; color:var(--dim); max-width:40ch; }
+  .eyebrow::after { content:""; width:30px; height:1px; background:linear-gradient(90deg,var(--teal),transparent); }
+  h1 { font-size:2.4rem; font-weight:800; letter-spacing:-.02em; margin:.4em 0 .15em; line-height:1.1; }
+  .date { color:var(--faint); font:13px/1.5 ui-monospace,Menlo,monospace; margin-bottom:2.4em; }
+  h2 { font-size:1.16rem; font-weight:700; margin:2em 0 .5em; color:var(--ink); letter-spacing:-.01em; }
+  h3 { font-size:1.04rem; font-weight:700; margin:1.6em 0 .35em; color:var(--ink); letter-spacing:-.01em; }
+  p, li { color:var(--dim); }
   strong { color:var(--ink); font-weight:600; }
-
-  section { margin-top:64px; }
-  h2 { color:var(--app); font-size:.85rem; font-weight:600;
-    letter-spacing:2px; text-transform:uppercase; margin:0 0 1em; }
-  p { color:var(--dim); }
-  p + p { margin-top:1em; }
-
-  /* numbered walk */
-  .steps { list-style:none; margin:0; padding:0; counter-reset:step; }
-  .steps li { position:relative; padding:0 0 22px 46px; counter-increment:step; }
-  .steps li:last-child { padding-bottom:0; }
-  .steps li::before { content:counter(step); position:absolute; left:0; top:-2px;
-    width:30px; height:30px; border-radius:50%; border:1px solid var(--line2);
-    color:var(--app); font:13px/30px ui-monospace,Menlo,monospace; text-align:center; }
-  .steps b { color:var(--ink); font-weight:600; }
-  .steps span { color:var(--dim); }
-
-  /* feature grid */
-  .feats { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:0; padding:0; list-style:none; }
-  .feats li { background:var(--panel); border:1px solid var(--line); border-left:2px solid var(--line2);
-    border-radius:14px; padding:18px 20px; transition:border-color .18s, background .18s; }
-  .feats li:hover { background:var(--panel2); border-color:var(--line2); border-left-color:var(--app); }
-  .feats h3 { margin:0 0 5px; color:var(--ink); font-size:1rem; font-weight:600; }
-  .feats p { margin:0; font-size:.95rem; color:var(--dim); }
-
-  /* score list */
-  .score { list-style:none; margin:0; padding:0; }
-  .score li { padding:16px 0; border-top:1px solid var(--line); }
-  .score li:first-child { border-top:0; padding-top:0; }
-  .score b { color:var(--ink); font-weight:600; }
-  .score .n { font:12px/1 ui-monospace,Menlo,monospace; color:var(--app);
-    letter-spacing:.5px; }
-
-  .callout { border-left:2px solid var(--app); padding:2px 0 2px 20px; margin:0; }
-  .callout p { color:var(--dim); }
-
-  .privacy { color:var(--dim); font-size:1.02rem; }
-
-  .status { margin-top:64px; display:flex; align-items:center; gap:12px;
-    font:12px/1 ui-monospace,Menlo,monospace; letter-spacing:2px; text-transform:uppercase;
-    color:var(--faint); }
-  .status .dot { width:9px; height:9px; border-radius:50%; background:var(--app); flex:0 0 auto;
-    box-shadow:0 0 0 3px var(--accent-glow); }
-  a.status { display:inline-flex; text-decoration:none; transition:color .18s; }
-  a.status:hover { color:var(--ink); }
-
-  footer { margin-top:80px; padding-top:28px; position:relative;
+  em { color:var(--dim); font-style:italic; }
+  a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
+  ul { padding-left:1.2em; } li { margin:.3em 0; }
+  hr { border:0; border-top:1px solid var(--line); margin:2.6em 0; }
+  .nav { margin-top:2.6em; padding-top:26px; border-top:1px solid var(--line);
+    font:13px/1.9 ui-monospace,Menlo,monospace; color:var(--faint); }
+  .nav a { color:var(--dim); margin-right:1.5em; text-decoration:none; }
+  .nav a:hover { color:var(--accent); }
+  footer { margin-top:32px; position:relative; padding-top:22px;
     font:13px/1.8 ui-monospace,Menlo,monospace; color:var(--faint); }
-  footer::before { content:""; position:absolute; top:0; left:0; width:132px; height:2px;
+  footer::before { content:""; position:absolute; top:0; left:0; width:110px; height:2px;
     border-radius:2px; background:var(--spectrum); opacity:.7; }
-  footer::after { content:""; position:absolute; top:0; left:0; right:0; height:1px;
-    background:var(--line); z-index:-1; }
-  footer a { color:var(--dim); text-decoration:none; transition:color .15s; }
-  footer a:hover { color:var(--app); }
-
+  footer a { color:var(--dim); text-decoration:none; } footer a:hover { color:var(--accent); }
   @media (prefers-color-scheme: light) {
     :root {
-      --bg:#f4f6f9; --bg-tint:#eef1f6;
-      --panel:#ffffff; --panel2:#f6f8fb;
-      --ink:#12151c; --dim:#535b6b; --faint:#7a8294;
-      --line:#e2e6ee; --line2:#d2d8e4;
-      --app:#346b51; --accent:#346b51; --accent-glow:rgba(52,107,81,.22);
+      --bg:#f4f6f9; --bg-tint:#eef1f6; --panel:#ffffff; --panel2:#f6f8fb;
+      --ink:#12151c; --dim:#535b6b; --faint:#7a8294; --line:#e2e6ee; --line2:#d2d8e4;
+      --accent:#9c5c14; --teal:#9c5c14; --link:#9c5c14;
       --spectrum:linear-gradient(90deg,#1f9d8d 0%,#38669e 32%,#6d6bc0 60%,#c07a1f 100%);
     }
     body { background:
@@ -138,102 +78,32 @@
       radial-gradient(820px 560px at 12% 3%, rgba(109,107,192,.05), transparent 62%),
       linear-gradient(180deg, var(--bg-tint), var(--bg) 42%); }
   }
-  @media (max-width:520px) {
-    h1 { font-size:2.1rem; } .hero { font-size:1.28rem; }
-    .wrap { padding:64px 20px 90px; }
-    .prism { width:112px; }
-    .feats { grid-template-columns:1fr; }
-  }
-  @media (prefers-reduced-motion: reduce) { .feats li { transition:none; } }
-  .footer-links { margin-bottom:10px; }
-  .footer-links a { margin-right:18px; }
-
-  /* screenshots */
-  .shots { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:0; }
-  .shots figure { margin:0; }
-  .shots img { width:100%; height:auto; display:block; border-radius:18px;
-    border:1px solid var(--line); background:var(--panel); }
-  .shots figcaption { font:12px/1.5 ui-monospace,Menlo,monospace; color:var(--faint);
-    letter-spacing:.5px; margin-top:8px; }
-  .fine { font-size:.9rem; color:var(--faint); }
-  @media (max-width:520px) { .shots { grid-template-columns:1fr 1fr; } .shots figure:last-child { display:none; } }
+  @media (max-width:520px) { h1 { font-size:2rem; } .wrap { padding:56px 20px 80px; } }
+  .card { background:var(--panel); border:1px solid var(--line);
+    border-radius:12px; padding:18px 20px; margin:1.2em 0; }
 </style>
 </head>
 <body>
 <div class="topline" aria-hidden="true"></div>
 <div class="wrap">
-  <a class="back" href="../">← Quiet Optics</a>
-
-  <img class="mark" src="../assets/icons/railrecipes.png" alt="" width="64" height="64"
-    style="width:64px;height:64px;border-radius:14px;border:1px solid var(--line);filter:none;">
-
   <div class="eyebrow">Rail Recipes</div>
-  <h1>Layouts from the track you own.</h1>
-  <div class="prism" aria-hidden="true"></div>
-  <p class="what">Got a basket of wooden train track and no idea what to build? Count what you have, or add the boxed sets you own. Rail Recipes finds layouts that actually close, then walks you and your kids through building one, piece by piece.</p>
+  <h1>Layouts from the track you own</h1>
+  <p>Count your wooden track, or add the boxed sets you own. Rail Recipes finds layouts that
+  really close (ovals, figure eights, bridges, sidings, passing loops) and walks you and your
+  kids through building one, piece by piece.</p>
+  <ul>
+    <li>Works out the real geometry, so the last piece meets the first</li>
+    <li>Step-by-step building with a plan that lights up each piece</li>
+    <li>Two dozen boxed sets built in</li>
+    <li>No accounts, no ads, nothing collected</li>
+    <li>Free to try; one purchase unlocks every layout, shared with your family</li>
+  </ul>
 
-  <section>
-    <h2>Why the last piece never fits</h2>
-    <p>Wooden track looks forgiving, but the geometry isn't. A big curve and a small curve turn the same angle on different circles, a switch quietly shifts the line sideways, and a figure eight only closes if the two halves come back to the crossing at exactly the right spot. Build by eye and you end up with a gap, a forced joint, or a loop that bends the track.</p>
-    <p>Rail Recipes does the arithmetic first. It works out each piece's real length and turn, tries the shapes your pieces can make, and only shows you layouts where <strong>the last piece meets the first</strong>.</p>
-  </section>
-
-  <section>
-    <h2>How it works</h2>
-    <ol class="steps">
-      <li><b>Count your basket.</b> <span>Tap in straights, curves, switches, crossings, ramps and pillars. Or add a boxed set in one tap: two dozen popular sets are built in.</span></li>
-      <li><b>Pick a layout.</b> <span>Every layout shows how many of your pieces it uses and how much floor it needs, so you can choose the big one or the one that fits the rug.</span></li>
-      <li><b>Build it together.</b> <span>A plan lights up the next pieces to lay, with plain steps like <em>“Lay 4 big curves that turn left”</em> and what to take from the basket.</span></li>
-      <li><b>All aboard.</b> <span>The loop closes. Your counts stay on your phone for next time.</span></li>
-    </ol>
-  </section>
-
-  <section>
-    <h2>See it</h2>
-    <div class="shots">
-      <figure><img src="img/1_basket.jpg" alt="Counting track pieces in Rail Recipes" width="550" height="1195" loading="lazy"></figure>
-      <figure><img src="img/3_layouts.jpg" alt="A list of layouts that close" width="550" height="1195" loading="lazy"></figure>
-      <figure><img src="img/4_build.jpg" alt="Step-by-step building plan" width="550" height="1195" loading="lazy"></figure>
-    </div>
-  </section>
-
-  <section>
-    <h2>What it makes</h2>
-    <ul class="feats">
-      <li><h3>Circles, ovals, big loops</h3><p>The classics, sized to the pieces you actually have.</p></li>
-      <li><h3>Figure eights</h3><p>Over a crossing, or over a bridge with ramps and pillars.</p></li>
-      <li><h3>Hills</h3><p>Ramps up and down, with the pillars placed for you.</p></li>
-      <li><h3>Sidings and passing loops</h3><p>Switches and a second track, so two trains can share the line.</p></li>
-      <li><h3>Two dozen boxed sets</h3><p>Add a whole set in one tap instead of counting every piece.</p></li>
-      <li><h3>iPhone and iPad</h3><p>A bigger plan on iPad, handy on the floor next to the track.</p></li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Free to try, one price to unlock</h2>
-    <p>Counting, every boxed set, and circles, ovals and big loops are <strong>free</strong>. A single <strong>one-time purchase</strong> unlocks figure eights, bridges, hills, sidings and passing loops for every basket you'll ever count. No subscription, and it's shared with your family through Family Sharing.</p>
-  </section>
-
-  <section>
-    <h2>Privacy</h2>
-    <p class="privacy">No accounts, no ads, no tracking, no analytics. Your piece counts are stored on your device and nowhere else. <a href="privacy.html">Privacy policy</a>.</p>
-  </section>
-
-  <div class="status">
-    <span class="dot"></span>
-    Coming soon to the App Store
+  <div class="nav">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support</a>
   </div>
-
-  <p class="fine" style="margin-top:40px">Works with BRIO and BRIO-compatible wooden track. BRIO is a trademark of BRIO AB. Rail Recipes is an independent app from Quiet Optics and is not affiliated with or endorsed by BRIO.</p>
-
-  <footer>
-    <div class="footer-links">
-      <a href="privacy.html">Privacy</a>
-      <a href="support.html">Support</a>
-    </div>
-    © 2026 Quiet Optics LLC ·
-    <a href="mailto:support@quietoptics.com">support@quietoptics.com</a>
-  </footer>
+  <footer>© 2026 Quiet Optics LLC · <a href="mailto:support@quietoptics.com">support@quietoptics.com</a></footer>
 </div>
 </body>
 </html>
